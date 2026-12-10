@@ -1,0 +1,48 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ---- Node / frontend ----
+node_modules/
+dist/
+*.local
+npm-debug.log*
+
+# ---- Secrets & local config ----
+.env
+.env.*
+!.env.example
+kaggle.json
+.streamlit/
+.claude/settings.local.json
+.claude/*.lock
+
+# ---- Runtime data (created when the app runs) ----
+backend/scans.db
+*.db
+*.sqlite3
+backend/uploads/
+
+# ---- Models (large binaries; rebuild with training/ or download) ----
+*.onnx
+*.pt
+*.pth
+*.keras
+*.h5
+backend/ml/class_names.json
+
+# ---- Training data & outputs ----
+training/data/
+*.parquet
+*.log
+
+# ---- OS / editor junk ----
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+backend/.smtp_password
